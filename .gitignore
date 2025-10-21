@@ -19,3 +19,7 @@ doc/api/
 *.js_
 *.js.deps
 *.js.map
+
+# FVM - Flutter Version Management
+.fvm/flutter_sdk
+# Keep .fvm/fvm_config.json tracked to share Flutter version across team
